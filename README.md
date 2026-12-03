@@ -14,7 +14,7 @@ Actualmente desarrollo Synapsale, una plataforma SaaS B2B de ventas con IA, dond
 - Mantenimiento evolutivo, refactorización, debugging y resolución de incidencias.
 - Automatización con IA aplicada a procesos comerciales y operativos.
 
-[![@FernandoSilvaVera's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=FernandoSilvaVera&theme=0)](https://git-wrapped.com/2026/FernandoSilvaVera)
+[![Mi GitHub Wrapped 2026](./github-wrapped-2026.png)](https://git-wrapped.com/profiles/FernandoSilvaVera?theme=3)
 
 ### Stack principal
 
