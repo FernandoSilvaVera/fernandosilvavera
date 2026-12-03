@@ -1,5 +1,7 @@
 ### Hola, soy Fernando Silva
 
+[![Mi GitHub Wrapped 2026](./github-wrapped-2026.png)](https://git-wrapped.com/profiles/FernandoSilvaVera?theme=3)
+
 Senior Full Stack Developer con más de 10 años de experiencia construyendo, manteniendo y evolucionando aplicaciones web, SaaS B2B, integraciones y herramientas internas de negocio.
 
 Trabajo principalmente con PHP/Laravel, Vue.js, React, .NET/C#, ASP.NET, APIs REST, MySQL/PostgreSQL, Linux y Git. Me enfoco en crear software mantenible, resolver problemas reales de negocio y evolucionar sistemas existentes con criterio técnico.
@@ -14,7 +16,6 @@ Actualmente desarrollo Synapsale, una plataforma SaaS B2B de ventas con IA, dond
 - Mantenimiento evolutivo, refactorización, debugging y resolución de incidencias.
 - Automatización con IA aplicada a procesos comerciales y operativos.
 
-[![Mi GitHub Wrapped 2026](./github-wrapped-2026.png)](https://git-wrapped.com/profiles/FernandoSilvaVera?theme=3)
 
 ### Stack principal
 
