@@ -33,7 +33,7 @@ I define the direction, review the changes and decide what ships.
   </tr>
   <tr>
     <td align="center"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7538887209865871360/">View certification</a></td>
-    <td align="center"><a href="https://git-wrapped.com/profiles/FernandoSilvaVera?theme=2">View activity</a></td>
+    <td align="center"><a href="https://git-wrapped.com/profiles/FernandoSilvaVera#numbers">View activity</a></td>
   </tr>
 </table>
 
