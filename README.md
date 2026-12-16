@@ -29,11 +29,11 @@ I define the direction, review the changes and decide what ships.
   </tr>
   <tr>
     <td align="center"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7538887209865871360/"><img src="./shakers-ai-native.png" width="216" alt="Shakers AI Certification — Fernando Silva Vera, AI Native"></a></td>
-    <td align="center"><a href="https://git-wrapped.com/profiles/FernandoSilvaVera?theme=3"><img src="./github-wrapped-2026.png" width="514" alt="GitHub Wrapped 2026 — FernandoSilvaVera, top 0.5%, 34,048 commits"></a></td>
+    <td align="center"><a href="https://git-wrapped.com/profiles/FernandoSilvaVera?theme=2"><img src="https://git-wrapped.com/api/github/wrapped-card?username=FernandoSilvaVera&amp;theme=2" width="514" alt="GitHub Wrapped 2026 — FernandoSilvaVera’s activity, commits and longest streak"></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7538887209865871360/">View certification</a></td>
-    <td align="center"><a href="https://git-wrapped.com/profiles/FernandoSilvaVera?theme=3">View activity</a></td>
+    <td align="center"><a href="https://git-wrapped.com/profiles/FernandoSilvaVera?theme=2">View activity</a></td>
   </tr>
 </table>
 
